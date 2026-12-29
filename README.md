@@ -1,2 +1,2 @@
-# my-public-post
+Pregunta rápida: ¿alguna vez has subido un vídeo currado y te has quedado con tres vistas? Me pasó hace poco y me dio bastante rabia. Mi truco fue pedir visualizaciones en https://es.mrpopular.net/ para darle algo de impulso inicial al contenido. Lo bueno es que no tuve que dar mil vueltas, elegí el servicio, pagué y empezó enseguida. Para mí funcionó como un primer empujón, el resto lo sigo haciendo con mis ideas y constancia. Si te pasa lo mismo, igual te interesa echarle un vistazo antes de rendirte.# my-public-post
 Public content sharing
